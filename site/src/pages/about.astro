@@ -1,7 +1,7 @@
 ---
 // About — per design_handoff_huemot_site/About.dc.html.
-// Stat values, offices, credentials and leadership all come from the existing
-// data; nothing here is a new claim.
+// Numbers, offices, skills and team match the 2026-27 company deck and come
+// from our own records. Do not add claims that the records cannot back.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PillButton from '../components/PillButton.astro';
 import SectionHead from '../components/SectionHead.astro';
@@ -10,63 +10,63 @@ import StatCounter from '../components/StatCounter.astro';
 import LeaderCard from '../components/LeaderCard.astro';
 import OfficeCard from '../components/OfficeCard.astro';
 import CTABand from '../components/CTABand.astro';
-import { seo, offices, credentials, contact, BOOKING_URL, BOOKING_EXTERNAL } from '../data/site.js';
+import { seo, offices, contact, BOOKING_URL, BOOKING_EXTERNAL } from '../data/site.js';
 
+// Every number here is from our own records (Private Limited and Inc
+// combined), the same figures as the 2026-27 company deck. Refresh them
+// together with the deck.
 const bands = [
   {
-    label: 'Overview',
+    label: 'Today',
     stats: [
-      { value: 500, suffix: '+', label: 'Engineers', tone: 'teal' },
-      { value: 3, suffix: '', label: 'Global Offices', tone: 'blue' },
-      { value: 2, suffix: '', label: 'Dev Centers', tone: 'purple' },
-      { value: 25, suffix: 'K', label: 'Sq.Ft Space', tone: 'pink' },
+      { value: 40, suffix: '+', label: 'Engineers on client projects', tone: 'teal' },
+      { value: 70, suffix: '+', label: 'People in the company', tone: 'blue' },
+      { value: 25, suffix: '+', label: 'Clients invoiced since Sept 2025', tone: 'purple' },
+      { value: 3, suffix: '', label: 'Companies: US, India, Canada', tone: 'pink' },
     ],
   },
   {
-    label: 'Clientele',
+    label: 'Hiring',
     stats: [
-      { value: 150, suffix: '+', label: 'Clients', tone: 'teal' },
-      { value: 15, suffix: '+', label: 'Countries', tone: 'blue' },
-      { value: 18, suffix: '+', label: 'Industry Verticals', tone: 'purple' },
-      { value: 90, suffix: '%', label: 'Client Retention', tone: 'pink' },
-    ],
-  },
-  {
-    label: 'Track Record',
-    stats: [
-      { value: 500, suffix: '+', label: 'Projects Delivered', tone: 'teal' },
-      { value: 100, suffix: '+', label: 'Apps Published', tone: 'blue' },
-      { value: 2, suffix: 'M+', label: 'Dev Hours', tone: 'purple' },
-      { value: 50, suffix: '+', label: 'Tech Stacks', tone: 'pink' },
+      { value: 150, suffix: '+', label: 'Hires recorded in our hiring system', tone: 'teal' },
+      { value: 95, suffix: '', label: 'Engineers interviewed in the last 90 days', tone: 'blue' },
+      { value: 50, suffix: '', label: 'Salesforce hires', tone: 'purple' },
+      { value: 18, suffix: '', label: 'Clients we have filled Salesforce roles for', tone: 'pink' },
     ],
   },
 ];
 
-// How the company is actually organised and how an engagement feels week to
-// week. Drawn from what the site already commits to elsewhere — named account
-// owner under SLA, two-week sprints, sprint demos, a delivery dashboard,
-// monthly business review, bench cover, two weeks notice — rather than new
-// claims about the company.
+// What working with us looks like, in the same words as the company deck.
 const operating = [
-  { t: 'You get a pod, not a queue', d: 'A ring-fenced team with named engineers who stay on your work. No shared resource pool, no silent reassignment to whoever shouted loudest this week.' },
-  { t: 'One person is accountable', d: 'A named account owner, under SLA, who runs the onboarding checklist, chairs the monthly business review and is the person you escalate to.' },
-  { t: 'A fixed rhythm', d: 'Two-week sprints, a demo at the end of every one, and a dashboard showing velocity, defects and SLA compliance. You should never have to ask how it is going.' },
-  { t: 'Attrition is our problem', d: 'Bench cover sits inside the pod. When someone leaves, the pod absorbs it — that is what the 90% retention figure is actually protecting.' },
-  { t: 'Leaving is not punished', d: 'Hand back seats on two weeks notice, with no renegotiation and no penalty. A partner you cannot leave is not a partner.' },
+  { t: 'You only meet people we have interviewed', d: 'Usually two technical rounds and one HR round, run by Huemot, before a profile reaches you. You get a few good profiles, not a pile of CVs.' },
+  { t: 'One person is accountable', d: 'You know who handles your account, and you can call them directly.' },
+  { t: 'We stay involved after joining', d: 'We track delivery with you through timesheets, attendance and monthly check-ins with you and the engineer.' },
+  { t: 'Problems are raised early', d: 'If something is not working, we raise it early and fix it, rather than leave it to you.' },
+  { t: 'No paid bench, a ready pool instead', d: 'Everyone on our payroll is on a client project. What we keep instead is a pool of engineers we have already interviewed, so for most roles we can share profiles within days.' },
 ];
 
 // Three offices, and what the spread is for.
 const reach = [
-  { t: 'Bhopal, India — HQ', d: 'Two development centres across 25,000 sq.ft, and where the majority of delivery sits.' },
-  { t: 'Dover, Delaware — USA', d: 'US contracting entity and the overlap hours for North American clients.' },
-  { t: 'Vancouver, BC — Canada', d: 'Canadian presence for clients who need work contracted and delivered in-region.' },
+  { t: 'Dover, Delaware — USA', d: 'Huemot Technology Inc. Our US company, which contracts with and bills our US clients.' },
+  { t: 'Bhopal, India', d: 'Huemot Technology Private Limited. Our delivery centre: recruiting, HR, payroll and finance.' },
+  { t: 'Vancouver, BC — Canada', d: 'Huemot Technology Canada Inc. For clients who want to contract in Canada.' },
 ];
 
-const leaders = [
+const skills = ['Salesforce', 'Java', 'Cloud and DevOps', 'Workday', 'Data and AI', 'Testing and QA', 'Business analysis', 'Project management', 'SAP', '.NET', 'Saviynt', 'AEM', 'iOS'];
+
+const directors = [
   { name: 'Raju Sahu', role: 'Chairman', photo: '/team/raju.png' },
   { name: 'Sangeeta Sahu', role: 'Managing Director', photo: '/team/sangeeta.png' },
-  { name: 'Prateek Maheshwari', role: 'Director of Sales', photo: '/team/prateek.png' },
-  { name: 'Niharika Sahu', role: 'Co-Founder', photo: '/team/niharika.png' },
+];
+
+// The people a client actually deals with. Same names, roles and duties as
+// the 2026-27 company deck.
+const team = [
+  { name: 'Priyanshu Sahu', role: 'Chief Executive Officer', note: 'Overall account and commercial terms', photo: '/team/priyanshu.png' },
+  { name: 'Ritika Asudani', role: 'Human Resource Manager', note: 'Hiring and candidate coordination', photo: '/team/ritika.png' },
+  { name: 'Niharika Sahu', role: 'Co-Founder & Director of Recruitment', note: 'Leads the recruiters who fill your roles', photo: '/team/niharika-2026.png' },
+  { name: 'Ashish Kumar Rathour', role: 'Senior Account Manager', note: 'Day-to-day client accounts', photo: '/team/ashish.png' },
+  { name: 'Shweta Singh Tomar', role: 'HR Operations Manager', note: 'Onboarding, payroll and compliance', photo: '/team/shweta.png' },
 ];
 ---
 
@@ -89,10 +89,10 @@ const leaders = [
         <span class="eyebrow rise rise-1">About Us</span>
         <h1 class="h1 ahero__title rise rise-2">Leading by Passion. Driven by <span class="teal">Innovation.</span></h1>
         <p class="lead ahero__lead rise rise-3">
-          Huemot Technology is a global IT consulting and software development company headquartered
-          in Bhopal, India, with offices in the USA and Canada. We specialize in AI-led digital
-          transformation, staff augmentation, and end-to-end product engineering across 50+
-          technology stacks — serving 150+ enterprises in 15+ countries.
+          Huemot Technology provides IT staffing and project delivery for technology companies,
+          with companies in the United States, India and Canada. We find, interview and look after
+          engineers in Salesforce, Java, cloud, data and AI, Workday and more, and we take on
+          project work with our own teams.
         </p>
         <div class="ahero__cta rise rise-4">
           <PillButton href={BOOKING_URL} external={BOOKING_EXTERNAL} variant="primary" size="lg">Book a Discovery Call</PillButton>
@@ -152,8 +152,15 @@ const leaders = [
   <section class="section aleaders">
     <div class="container">
       <SectionHead eyebrow="Leadership" title="The Team Behind Huemot." />
-      <div class="aleaders__grid stagger">
-        {leaders.map((l) => (
+      <h3 class="aleaders__label">Directors</h3>
+      <div class="aleaders__grid aleaders__grid--directors stagger">
+        {directors.map((l) => (
+          <div class="reveal"><LeaderCard {...l} /></div>
+        ))}
+      </div>
+      <h3 class="aleaders__label">The people you will work with</h3>
+      <div class="aleaders__grid aleaders__grid--team stagger">
+        {team.map((l) => (
           <div class="reveal"><LeaderCard {...l} /></div>
         ))}
       </div>
@@ -176,8 +183,8 @@ const leaders = [
       <div class="reveal">
         <SectionHead
           eyebrow="Global Presence"
-          title="Offices Across 3 Countries."
-          lead="25,000 sq.ft across two development centers. ISO 27001:2013 and ISO 9001:2015 certified."
+          title="Three Companies, One Delivery Team."
+          lead="Clients sign with the Huemot company in their own country and are billed in their own currency."
         />
         <div class="aoffices__list">
           {offices.map((o) => <OfficeCard {...o} />)}
@@ -197,7 +204,7 @@ const leaders = [
     <div class="container">
       <span class="eyebrow">How we operate</span>
       <h2 class="h2 abops__h2">What it is actually like to work with us.</h2>
-      <p class="lead abops__lead">The delivery model matters more than the headcount. This is what you are buying when you buy a pod.</p>
+      <p class="lead abops__lead">We stay responsible for every engineer, from the first CV to their last day on your project.</p>
       <div class="abops__grid stagger">
         {operating.map((o) => (
           <div class="abop reveal">
@@ -212,9 +219,9 @@ const leaders = [
   <!-- ===== REACH ===== -->
   <section class="section section--band abreach">
     <div class="container">
-      <span class="eyebrow">Why three countries</span>
+      <span class="eyebrow">Why three companies</span>
       <h2 class="h2 abops__h2">Where the work happens.</h2>
-      <p class="lead abops__lead">The spread is about contracting and overlap hours, not flags on a map. Delivery is concentrated in India; the other two entities exist so clients can contract locally and hold working hours that overlap their own.</p>
+      <p class="lead abops__lead">Each company exists so clients can contract locally. Recruiting, HR, payroll and finance run from our delivery centre in India.</p>
       <div class="abreach__grid stagger">
         {reach.map((r) => (
           <div class="abreach__item reveal">
@@ -229,16 +236,16 @@ const leaders = [
   <!-- ===== CREDENTIALS ===== -->
   <section class="section acreds">
     <div class="container acreds__inner">
-      <h2 class="eyebrow">Credentials &amp; Partners</h2>
+      <h2 class="eyebrow">Skills we hire for</h2>
       <div class="acreds__chips reveal">
-        {credentials.map((c) => <span class="chip">{c}</span>)}
+        {skills.map((c) => <span class="chip">{c}</span>)}
       </div>
     </div>
   </section>
 
   <CTABand
     title="Let's Build Something Enduring."
-    lead="Book a 30-minute discovery call. We'll map your goals to a pod and a plan."
+    lead="Book a 30-minute discovery call. Tell us the roles or the project, and we will come back with people and a plan."
   />
 </BaseLayout>
 
@@ -273,7 +280,14 @@ const leaders = [
 
   /* ---------- Leadership ---------- */
   .aleaders { background: #fff; }
-  .aleaders__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(16px, 2vw, 24px); margin-top: 34px; }
+  .aleaders__label {
+    margin-top: 40px; text-align: center; font-family: var(--font-sans);
+    font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+  }
+  .aleaders__grid { display: grid; gap: clamp(16px, 2vw, 24px); margin-top: 22px; }
+  .aleaders__grid--directors { grid-template-columns: repeat(2, minmax(0, 240px)); justify-content: center; }
+  .aleaders__grid--team { grid-template-columns: repeat(5, 1fr); }
+  @media (max-width: 900px) { .aleaders__grid--team { grid-template-columns: repeat(3, 1fr); row-gap: 32px; } }
 
   /* ---------- Offices ---------- */
   .aoffices__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
@@ -322,6 +336,6 @@ const leaders = [
   }
   @media (max-width: 560px) {
     .aband__grid { grid-template-columns: 1fr 1fr; }
-    .aleaders__grid { grid-template-columns: 1fr 1fr; }
+    .aleaders__grid--team { grid-template-columns: 1fr 1fr; }
   }
 </style>

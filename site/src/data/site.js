@@ -112,10 +112,11 @@ export const seo = {
       'Enterprise solutions, staff augmentation, and end-to-end product engineering — delivered by 500+ engineers across 50+ technology stacks. 150+ clients, 90% retention.',
   },
   about: {
-    title: 'About Huemot | 500+ Engineers, 150+ Clients, 3 Global Offices',
+    title: 'About Huemot | IT Staffing and Project Delivery in the US, India and Canada',
     description:
-      'Global IT consulting and software development company headquartered in Bhopal, India, with offices in the USA and Canada. AI-led digital transformation across 50+ stacks.',
+      'Huemot finds, interviews and looks after engineers for technology companies, with companies in the US, India and Canada. 40+ engineers on client projects today.',
   },
+
   services: {
     title: 'IT Services | Product Engineering, Staff Augmentation, Managed Services | Huemot',
     description:

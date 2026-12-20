@@ -1,7 +1,7 @@
 ---
 // Leadership portrait card. Extracted verbatim from the pattern about.astro
 // already used, so the redesign and any future page share one implementation.
-const { name, role, photo } = Astro.props;
+const { name, role, photo, note } = Astro.props;
 ---
 
 <article class="leader">
@@ -14,6 +14,7 @@ const { name, role, photo } = Astro.props;
   />
   <h3 class="leader__name">{name}</h3>
   <p class="leader__role">{role}</p>
+  {note && <p class="leader__note">{note}</p>}
 </article>
 
 <style>
@@ -25,4 +26,5 @@ const { name, role, photo } = Astro.props;
   }
   .leader__name { font-size: 1.15rem; margin-bottom: 4px; }
   .leader__role { color: var(--muted); font-size: 0.95rem; }
+  .leader__note { margin-top: 8px; color: var(--body); font-size: 0.88rem; line-height: 1.45; }
 </style>
