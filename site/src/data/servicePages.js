@@ -12,9 +12,8 @@
 // newly written is methodology — how the work runs and what each phase leaves
 // behind — which is craft description rather than a client claim.
 //
-// `stats` are reused site-wide figures only (50+ stacks, 500+ engineers,
-// 24x7 support, 14-day sprint zero). Nothing here introduces a number the site
-// was not already publishing.
+// `stats` are site-wide figures only (24x7 support, 14-day sprint zero) or
+// numbers from our own records shared with the 2026-27 company deck.
 
 const SPRINT_ZERO = { value: 14, suffix: '', label: 'Days to Sprint Zero', tone: 'teal' };
 
@@ -27,7 +26,7 @@ export const servicePages = [
     lead: 'End-to-end product development from ideation to launch, run by Agile Pods that ship robust, scalable, intuitive products — and stay to maintain them.',
     img: '/images/home/code-screen',
     alt: 'Code on a laptop screen',
-    stats: [SPRINT_ZERO, { value: 100, suffix: '+', label: 'Apps Published', tone: 'blue' }, { value: 50, suffix: '+', label: 'Technology Stacks', tone: 'purple' }],
+    stats: [SPRINT_ZERO, { value: 40, suffix: '+', label: 'Engineers on Client Projects', tone: 'blue' }, { value: 95, suffix: '', label: 'Interviewed in 90 Days', tone: 'purple' }],
     challenges: [
       'A prototype that proved the idea and cannot carry the roadmap.',
       'Velocity falling every quarter while the team grows.',
@@ -71,7 +70,7 @@ export const servicePages = [
     lead: 'DevOps-as-a-Service, cloud migration and the pipeline work that turns a release from an evening of held breath into a routine that runs itself.',
     img: '/images/site/server-racks',
     alt: 'Server racks in a data centre',
-    stats: [SPRINT_ZERO, { value: 24, suffix: 'x7', label: 'Managed Support', tone: 'blue' }, { value: 50, suffix: '+', label: 'Technology Stacks', tone: 'purple' }],
+    stats: [SPRINT_ZERO, { value: 24, suffix: 'x7', label: 'Managed Support', tone: 'blue' }, { value: 95, suffix: '', label: 'Interviewed in 90 Days', tone: 'purple' }],
     challenges: [
       'Releases happen at night because that is when it is safe to break things.',
       'Environments that differ in ways nobody has written down.',
@@ -115,7 +114,7 @@ export const servicePages = [
     lead: 'Consulting, optimisation and automation powered by AI and Gen-AI — aimed at the two or three processes where the money actually is, not at a five-year programme.',
     img: '/images/site/whiteboard',
     alt: 'Planning session at a whiteboard',
-    stats: [SPRINT_ZERO, { value: 18, suffix: '+', label: 'Industry Verticals', tone: 'blue' }, { value: 500, suffix: '+', label: 'Projects Delivered', tone: 'purple' }],
+    stats: [SPRINT_ZERO, { value: 40, suffix: '+', label: 'Engineers on Client Projects', tone: 'blue' }, { value: 95, suffix: '', label: 'Interviewed in 90 Days', tone: 'purple' }],
     challenges: [
       'A transformation programme measured in slides rather than shipped change.',
       'Processes automated at the edges while the expensive middle stays manual.',
@@ -159,7 +158,7 @@ export const servicePages = [
     lead: 'SLA-driven IMS with 24x7 support, governance and deep technology expertise — the unglamorous operation that keeps the thing you already built working.',
     img: '/images/site/ops-screens',
     alt: 'Operations monitoring screens',
-    stats: [{ value: 24, suffix: 'x7', label: 'Support Coverage', tone: 'teal' }, { value: 90, suffix: '%', label: 'Client Retention', tone: 'blue' }, { value: 500, suffix: '+', label: 'Engineers', tone: 'purple' }],
+    stats: [{ value: 24, suffix: 'x7', label: 'Support Coverage', tone: 'teal' }, { value: 40, suffix: '+', label: 'Engineers on Client Projects', tone: 'blue' }],
     challenges: [
       'Your best engineers spend their week on tickets instead of the roadmap.',
       'Incidents get fixed and the cause never does, so they come back.',
@@ -203,7 +202,7 @@ export const servicePages = [
     lead: 'Functional and non-functional testing, automation frameworks and specialised testing — built so the suite is trusted enough that a red build actually stops a release.',
     img: '/images/site/test-bench',
     alt: 'Engineer working at a test bench',
-    stats: [SPRINT_ZERO, { value: 50, suffix: '+', label: 'Technology Stacks', tone: 'blue' }, { value: 500, suffix: '+', label: 'Projects Delivered', tone: 'purple' }],
+    stats: [SPRINT_ZERO, { value: 40, suffix: '+', label: 'Engineers on Client Projects', tone: 'blue' }, { value: 95, suffix: '', label: 'Interviewed in 90 Days', tone: 'purple' }],
     challenges: [
       'A suite so flaky that a red build gets re-run instead of read.',
       'Coverage numbers that are high and prove nothing.',
@@ -244,10 +243,10 @@ export const servicePages = [
     group: 'Run',
     eyebrow: 'Cybersecurity',
     title: 'Security Review You Can Pass.',
-    lead: 'Security operations, incident response, vulnerability management and threat intelligence — from a firm that is ISO 27001:2013 certified and used to being on the other side of enterprise security review.',
+    lead: 'Security operations, incident response, vulnerability management and threat intelligence — from engineers used to working inside enterprise security review.',
     img: '/images/site/security-ops',
     alt: 'Security operations monitoring',
-    stats: [{ value: 24, suffix: 'x7', label: 'Security Operations', tone: 'teal' }, { value: 2, suffix: '', label: 'ISO Certifications', tone: 'blue' }, { value: 500, suffix: '+', label: 'Engineers', tone: 'purple' }],
+    stats: [{ value: 24, suffix: 'x7', label: 'Security Operations', tone: 'teal' }, { value: 40, suffix: '+', label: 'Engineers on Client Projects', tone: 'blue' }],
     challenges: [
       'A pen-test report from last year with most findings still open.',
       'Vulnerability scanning that produces a list nobody triages.',
@@ -277,7 +276,6 @@ export const servicePages = [
     ],
     stack: ['SIEM', 'Snyk', 'OWASP ZAP', 'Burp Suite', 'HashiCorp Vault', 'AWS Security Hub', 'Falco'],
     faq: [
-      { q: 'Are you certified?', a: 'Huemot holds ISO 27001:2013 and ISO 9001:2015. Ask us for the certificates and scope statements on the call — your security team will want both, and they should.' },
       { q: 'Can you help us answer a client security questionnaire?', a: 'Yes, and it is a common request. We have been on the receiving end of enough enterprise reviews to know what the evidence needs to look like.' },
       { q: 'Do you do penetration testing?', a: 'We do assessment, remediation and verification. Where an independent third-party pen test is the right answer — and for certification it often is — we will say so rather than mark our own homework.' },
     ],

@@ -93,23 +93,13 @@ export const offices = [
   },
 ];
 
-export const credentials = [
-  'ISO 27001:2013',
-  'ISO 9001:2015',
-  'Salesforce Certified Partner',
-  'AWS',
-  'Microsoft',
-  'Google Cloud',
-  'Odoo',
-  'SAP',
-];
 
 // Per-page SEO (from copy doc). description kept concise for search snippets.
 export const seo = {
   home: {
     title: 'Huemot Technology | AI-Led Software Development & Digital Transformation',
     description:
-      'Enterprise solutions, staff augmentation, and end-to-end product engineering — delivered by 500+ engineers across 50+ technology stacks. 150+ clients, 90% retention.',
+      'IT staffing and project delivery for technology companies: engineers we have already interviewed, in Salesforce, Java, cloud, data and AI, Workday and more. 40+ engineers on client projects today.',
   },
   about: {
     title: 'About Huemot | IT Staffing and Project Delivery in the US, India and Canada',
@@ -120,12 +110,12 @@ export const seo = {
   services: {
     title: 'IT Services | Product Engineering, Staff Augmentation, Managed Services | Huemot',
     description:
-      'Four ways to engage, ten engineering practices, and 50+ technologies. Team augmentation, product engineering, digital transformation, and managed services.',
+      'Four ways to engage and ten engineering practices. Team augmentation, product engineering, digital transformation, and managed services.',
   },
   salesforce: {
-    title: 'Certified Salesforce Partner India | 75+ Consultants, 5 MVPs | Huemot',
+    title: 'Salesforce Developers, Architects and Consultants | Huemot',
     description:
-      'A certified Salesforce partner practice built around customer success. 75+ certified consultants, 5 Salesforce MVPs, 100% certified team, 350% YoY growth.',
+      'Salesforce is about 1 in 3 of our hires: 50 Salesforce hires, 15+ people on client projects today, 18 clients served. Health Cloud, OmniStudio, Agentforce.',
   },
   ai: {
     title: 'AI, ML & Automation Center of Excellence | Huemot',

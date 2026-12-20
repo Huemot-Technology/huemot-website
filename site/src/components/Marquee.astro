@@ -6,7 +6,7 @@ const { items = [], speed = 32 } = Astro.props;
 const loop = [...items, ...items];
 ---
 
-<div class="marquee" role="list" aria-label="Certifications and technology partners">
+<div class="marquee" role="list" aria-label="Skills we hire for">
   <div class="marquee__track" style={`--speed:${speed}s`}>
     {loop.map((item, i) => (
       <span class="marquee__item" role="listitem" aria-hidden={i >= items.length ? 'true' : undefined}>

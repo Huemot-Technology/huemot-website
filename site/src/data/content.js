@@ -21,8 +21,8 @@ export const comparison = {
     { label: 'Time to first commit', values: ['Months — sourcing, notice periods, ramp-up', '14 days, contract to sprint zero', '2–3 weeks, highly variable'] },
     { label: 'Who owns the outcome', values: ['Your engineering manager', 'A named account owner, under SLA', 'Nobody'] },
     { label: 'Scaling down', values: ['Redundancy process and cost', 'Two weeks notice, no penalty', 'End of contract'] },
-    { label: 'Breadth of skills', values: ['What you hired for', '50+ stacks from one pool', 'One person, one skill'] },
-    { label: 'Security posture', values: ['Your own', 'ISO 27001:2013 · ISO 9001:2015 · NDAs and MSAs', 'Platform terms only'] },
+    { label: 'Breadth of skills', values: ['What you hired for', 'Many skills from one pool', 'One person, one skill'] },
+    { label: 'Security posture', values: ['Your own', 'NDAs and MSAs · your access rules', 'Platform terms only'] },
     { label: 'Continuity', values: ['Attrition risk on you', 'Bench cover inside the pod', 'Restart from zero'] },
   ],
 };
@@ -54,7 +54,7 @@ export const roles = [
     { role: 'Product Manager', meta: 'Discovery, roadmap, stakeholder wrangling' },
     { role: 'Product Designer', meta: 'UX research, design systems, prototyping' },
     { role: 'QA Automation Engineer', meta: 'Selenium, Playwright, performance testing' },
-    { role: 'Salesforce Consultant', meta: 'Certified · 75 consultants, 5 MVPs in practice' },
+    { role: 'Salesforce Consultant', meta: 'Developers, architects, BAs · 50 Salesforce hires' },
   ] },
 ];
 

@@ -18,11 +18,11 @@ import DarkBand from '../components/DarkBand.astro';
 import { seo, BOOKING_URL, BOOKING_EXTERNAL } from '../data/site.js';
 
 const bandStats = [
-  { value: 500, suffix: '+', label: 'Engineers', tone: 'teal' },
-  { value: 50, suffix: '+', label: 'Technology Stacks', tone: 'blue' },
-  { value: 150, suffix: '+', label: 'Clients', tone: 'purple' },
-  { value: 90, suffix: '%', label: 'Client Retention', tone: 'pink' },
-  { value: 15, suffix: '+', label: 'Countries', tone: 'amber' },
+  { value: 40, suffix: '+', label: 'Engineers on Client Projects', tone: 'teal' },
+  { value: 70, suffix: '+', label: 'People in the Company', tone: 'blue' },
+  { value: 25, suffix: '+', label: 'Clients Since Sept 2025', tone: 'purple' },
+  { value: 150, suffix: '+', label: 'Hires Recorded', tone: 'pink' },
+  { value: 3, suffix: '', label: 'Companies: US, India, Canada', tone: 'amber' },
 ];
 
 const featured = [
@@ -54,7 +54,7 @@ const featured = [
 
 // Each tile deep-links to its offering on /services, which carries matching ids.
 const engageTiles = [
-  { t: 'Team Augmentation', d: 'Battle-tested engineers across 50+ stacks. Agile and on demand — zero operational overhead.', href: '/services#team-augmentation' },
+  { t: 'Team Augmentation', d: 'Interviewed engineers in Salesforce, Java, cloud, data and AI and more. Agile and on demand — zero operational overhead.', href: '/services#team-augmentation' },
   { t: 'Product Engineering', d: 'Full-cycle product development from ideation to launch, run by Agile Pods.', href: '/services#product-engineering' },
   { t: 'Digital Transformation', d: 'Consulting, optimization and automation powered by AI and Gen-AI.', href: '/services#digital-transformation' },
   { t: 'Managed Services', d: 'SLA-driven 24x7 support and governance that runs business-as-usual.', href: '/services#managed-services' },
@@ -114,16 +114,16 @@ const allocation = [
       <div>
         <h1 class="h1 hhero__title rise rise-1">Your Next Release Is Already <span class="teal">Staffed.</span></h1>
         <p class="lead hhero__lead rise rise-2">
-          500+ engineers across 50+ stacks, assembled into a pod that ships from day one. From
-          conversation to code in two weeks — that's our promise.
+          Engineers we have already interviewed, in Salesforce, Java, cloud, data and AI, Workday and more — placed in
+          your team, or run as a project by us. For most roles, you see profiles within days.
         </p>
         <div class="hhero__cta rise rise-3">
           <PillButton href={BOOKING_URL} external={BOOKING_EXTERNAL} variant="primary" size="lg">Book a Discovery Call</PillButton>
           <PillButton href="#work" variant="ghost" size="lg" arrow={false}>See the Work</PillButton>
         </div>
         <p class="hhero__trust rise rise-4">
-          Trusted by <strong>150+</strong> enterprises across <strong>15+</strong> countries ·
-          <strong>90%</strong> retention
+          <strong>40+</strong> engineers on client projects ·
+          <strong>25+</strong> clients invoiced since Sept 2025
         </p>
       </div>
 

@@ -1,9 +1,9 @@
 // Practice detail pages — /salesforce and /ai-automation.
 //
 // Sourcing rule, same as industryPages.js: no new claims. Every headline figure
-// here already appeared on the page it replaces (75+ consultants, 5 MVPs, 100%
-// certified, 350% YoY on Salesforce; the four implementation highlights and the
-// AssureIQ metrics on AI). The clouds, verticals and lifecycle steps are the
+// here already appeared on the page it replaces (the four implementation
+// highlights and the AssureIQ metrics on AI). Salesforce figures (Dec 2026) are
+// from our own records, the same as the 2026-27 company deck. The clouds, verticals and lifecycle steps are the
 // existing lists.
 //
 // What IS new is methodology: how an engagement actually runs, what each phase
@@ -16,14 +16,13 @@ export const practicePages = {
     eyebrow: 'Salesforce Practice',
     title: 'A Salesforce Practice, Not a Staffing Desk.',
     lead:
-      'Seventy-five certified consultants and five Salesforce MVPs who join an org that already has history — legacy objects, unmanaged packages, a data model that drifted three admins ago — and leave it maintainable.',
+      'Salesforce is our biggest skill, about 1 in 3 of our hires: developers, architects, business analysts and QA who join an org that already has history — legacy objects, unmanaged packages, a data model that drifted three admins ago — and leave it maintainable.',
     img: '/images/site/whiteboard',
     alt: 'Consultants working through a plan at a whiteboard',
     stats: [
-      { value: 75, suffix: '+', label: 'Certified Consultants', tone: 'teal' },
-      { value: 5, suffix: '', label: 'Salesforce MVPs', tone: 'blue' },
-      { value: 100, suffix: '%', label: 'Certified Team', tone: 'purple' },
-      { value: 350, suffix: '%', label: 'YoY Growth', tone: 'pink' },
+      { value: 50, suffix: '', label: 'Salesforce Hires', tone: 'teal' },
+      { value: 15, suffix: '+', label: 'On Client Projects Today', tone: 'blue' },
+      { value: 18, suffix: '', label: 'Clients Served', tone: 'purple' },
     ],
     challenges: [
       'An org nobody fully understands any more — undocumented automation firing in an order no one can predict.',
